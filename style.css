@@ -1,0 +1,155 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(239, 243, 245);;
+}
+
+header{
+    text-align: center;
+    padding: 4vw;
+    background-color: rgb(0, 112, 112);
+}
+
+a {
+    color: rgb(229, 229, 255);
+    padding-right: 2px;
+}
+
+footer {
+    background-color:rgb(0, 112, 112);
+    color: rgb(229, 229, 255);
+    text-align: center;
+    padding: 3vw;
+}
+
+h1{
+    font-size: 4vw;
+    color: aliceblue;
+    
+}
+
+main{
+    padding-top: 3vh;
+}
+
+h2{
+    text-align: center;
+    font-size: 3.5vw;
+    color: rgb(63, 63, 63);
+}
+
+
+#periodic-container{
+    display: grid;
+    grid-template-columns: repeat(18, 5vw);
+    column-gap: 0.3vh;
+    row-gap: 0.5vh;
+    width: max-content;
+    margin: 0 auto;
+}
+
+.element{
+    display: flex;
+    flex-flow: column nowrap;
+    text-align: center;
+    row-gap: 0.5vh;
+    background-color: cadetblue;
+    padding: 1.5vw 0;
+    
+}
+
+
+
+section{
+    padding: 1vw 2vw;
+}
+
+.atomic-number{
+    font-size: 1vw;
+}
+
+.symbol{
+    font-size: 1.5vw;
+    font-weight: 500;
+}
+
+.name{
+    font-size: 0.7vw;
+}
+
+#helium {
+    grid-column: 18/19;
+}
+#boron {
+    grid-column: 13/14;
+}
+
+#aluminum{
+    grid-column: 13/14;
+}
+
+#hafnium{
+    grid-column: 4/5;
+}
+
+#rutherfordium {
+    grid-column: 4/5;
+}
+
+#lanthanum{
+    grid-column: 4/5;
+}
+
+#actinium{
+    grid-column: 4/5;
+}
+
+.non-metal, .halogen{
+    background-color: rgb(255, 255, 212);
+}
+
+.alkali-metal{
+    background-color: rgb(247, 171, 171);
+}
+
+.alkaline-earth-metal{
+    background-color: rgb(198, 136, 255);
+}
+
+.transition-metal{
+    background-color: rgb(69, 69, 255);
+}
+
+.metalloid{
+    background-color: greenyellow;
+}
+
+.post-transition-metal{
+    background-color: rgb(98, 165, 98);
+}
+
+.noble-gas{
+    background-color: rgb(245, 177, 50);
+}
+
+.lanthanide{
+    background-color: rgb(141, 255, 255);
+}
+
+.actinide{
+    background-color: aquamarine;
+}
+
+/* Media query - mobile screens */
+@media screen  and (max-width: 780px){
+
+    h1{
+        font-size: 6vw;
+    }
+
+    h2{
+        font-size: 5vw;
+    }
+    
+}
